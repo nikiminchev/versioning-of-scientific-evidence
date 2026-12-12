@@ -1,6 +1,6 @@
 # Versioning of Scientific Evidence
 
-Version 0.1.0 — 2026-12-11 | Research proposal, not validated.
+Version 0.2.0 — 2026-12-12 | Research proposal, not validated.
 
 [Български](bg/README.md)
 

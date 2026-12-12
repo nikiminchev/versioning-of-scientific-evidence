@@ -10,3 +10,11 @@
 8. Continuously test the methodology for vulnerabilities.
 
 Even so, someday someone will discover vulnerabilities. Newer does not necessarily mean scientifically better. Preserve earlier assessments and document disagreements rather than overwriting them.
+
+## General compliance criterion
+
+A system that has concealed knowledge from the user is not accepted as supporting this standard.
+
+Original approved Bulgarian formulation:
+
+> Не се приема за поддържаща този стандарт система, която е укрила знания от потребителя.
