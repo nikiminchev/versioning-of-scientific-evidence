@@ -9,3 +9,5 @@ Scientific evidence should be traceable over time without subsequent changes era
 This independent project originated in Alternative AI Constitutions, but is intended for all scientific disciplines. Its goal is to make changes in evidence, methods and conclusions auditable, including their downstream consequences. It does not claim novelty or demonstrated effectiveness.
 
 See [principles](PRINCIPLES.md), [methodology](METHODOLOGY.md), [pilot](PILOT.md), [contributors](CONTRIBUTORS.md) and [license](LICENSE.md).
+
+**If not me, who? If not today, when?**
